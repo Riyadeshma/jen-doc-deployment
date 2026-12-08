@@ -7,7 +7,7 @@ pipeline {
     }
 
     environment {
-        IMAGE = 'YOUR_DOCKERHUB_USERNAME/nginx-student-app'
+        IMAGE = 'riyaa0312/nginx-student-app'
         CONTAINER = 'nginx-student-container'
     }
 
